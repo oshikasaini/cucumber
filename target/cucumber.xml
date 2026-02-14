@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.222" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-03T08:58:12.857331400Z">
+<testcase classname="Testing Login Functionality" name="Testing positive test cases" time="0.017">
+<system-out><![CDATA[
+Given user is on the home screen............................................passed
+And account is already created..............................................passed
+When correct usrname is enetered............................................passed
+And correct password is enetered............................................passed
+Then user is succesfully logged in..........................................passed
+]]></system-out>
+</testcase>
+</testsuite>
